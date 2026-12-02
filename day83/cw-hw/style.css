@@ -1,0 +1,184 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #FAFAFA;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    bottom: 190px;
+    width: 325px;
+}
+
+h1 {
+    color: white;
+}
+
+.moon {
+    width: 16px;
+    height: 16px;
+}
+
+.p1,
+.p3,
+.specp {
+    color: #9495A5;
+    font-weight: 400;
+}
+
+.p2 {
+    color: #494C6B;
+    font-weight: 400;
+}
+
+.p3 {
+    font-weight: 500;
+}
+
+.specp {
+    text-decoration: line-through;
+}
+
+.create,
+.create2 {
+    display: flex;
+    align-items: center;
+    width: 327px;
+    height: 48px;
+    background-color: white;
+    border-radius: 5px;
+    padding-left: 20px;
+}
+
+.create {
+    justify-content: flex-start;
+    position: relative;
+    bottom: 135px;
+}
+
+.create2 {
+    justify-content: space-between;
+}
+
+.innercreate,
+.innercreate2  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+    width: 287px;
+}
+
+.maincard {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    bottom: 120px;
+    width: 327px;
+    height: fit-content;
+    margin-bottom: 16px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.liner {
+    width: 327px;
+    height: 1px;
+    background-color: #E3E4F1;
+}
+
+.cross {
+    width: 11px;
+    height: 11px;
+    margin-left: auto;
+}
+
+.pscpecs {
+    color: #3A7CFD;
+    font-weight: 700;
+}
+
+#last {
+    position: relative;
+    bottom: 120px;
+}
+
+#drag {
+    position: relative;
+    bottom: 70px;
+}
+
+.bgmob {
+    display: block;
+}
+
+.bglap {
+    display: none;
+}
+
+@media (min-width: 1024px) {
+    .heading,
+    .create,
+    .maincard,
+    .create2,
+    .liner {
+        width: 540px;
+    }
+
+    .heading {
+        bottom: 250px;
+    }
+
+    .create {
+        bottom: 200px;
+    }
+
+    .maincard,
+    #last {
+        bottom: 185px;
+    }
+
+    .innercreate,
+    .innercreate2 {
+        width: 500px;
+    }
+
+    #drag {
+        bottom: 135px;
+    }
+
+    .bglap {
+        display: block;
+    }
+    
+    .bgmob {
+        display: none;
+    }
+}
+
+.checkstyle {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #D2D3DB;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.checkstyle:checked {
+    background: linear-gradient(135deg, #55DDFF 0%, #C058F3 100%);
+}
